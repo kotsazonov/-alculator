@@ -1,0 +1,91 @@
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #2c3e50, #4ca1af);
+}
+
+.cal {
+    width: 320px;
+    background: #1e1e1e;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+.cal h1 {
+    text-align: center;
+    color: #ccc;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.display {
+    width: 100%;
+    height: 60px;
+    background: #000;
+    color: #0f0;
+    font-size: 28px;
+    text-align: right;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+.but {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.knopka {
+    height: 55px;
+    font-size: 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #2f2f2f;
+    color: #fff;
+    box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.4);
+    transition: background 0.15s, transform 0.05s;
+}
+
+.knopka:hover {
+    background: #3a3a3a;
+}
+
+.knopka:active {
+    transform: translateY(2px);
+    box-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.4);
+}
+
+/* Кнопки операций */
+.knopka:nth-child(4n),
+.knopka:nth-last-child(-n+2) {
+    background: #ff9500;
+}
+
+.knopka:nth-child(4n):hover,
+.knopka:nth-last-child(-n+2):hover {
+    background: #ffa733;
+}
+
+/* Кнопка равно */
+.knopka:last-child {
+    background: #34c759;
+    color: #000;
+    font-weight: bold;
+}
+
+.knopka:last-child:hover {
+    background: #4cd964;
+}
